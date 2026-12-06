@@ -1,16 +1,66 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Niruksan10/Niruksan10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Niruksan!
 
-Here are some ideas to get you started:
+### 💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building ideas into reality through code.
+
+![](https://komarev.com/ghpvc/?username=Niruksan10&color=brightgreen)
+
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Student and Aspiring Software Developer
+- 💻 Interested in Web Development
+- 🌱 Currently learning Full Stack Development
+- 🏠 Working on HomeFIX Project
+- 🏅 Interested in building real-world applications
+- 📍 Jaffna, Sri Lanka
+
+---
+
+## 🛠️ Technologies & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,java,git,github,vscode" />
+</p>
+
+---
+
+## 📂 My Projects
+
+### 🏠 HomeFIX
+Home service repair platform connecting customers with technicians.
+
+### 🏅 Sports Club Management System
+A system for managing students, payments and administration.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Niruksan10&show_icons=true&theme=tokyonight" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niruksan10&layout=compact&theme=tokyonight" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/Niruksan10
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+</div>
