@@ -12,14 +12,14 @@ Building ideas into reality through code.
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🎓 Student and Aspiring Software Developer
-- 💻 Interested in Web Development
-- 🌱 Currently learning Full Stack Development
-- 🏠 Working on HomeFIX Project
-- 🏅 Interested in building real-world applications
-- 📍 Jaffna, Sri Lanka
+-  Student and Aspiring Software Developer
+-  Interested in Web Development
+-  Currently learning Full Stack Development
+-  Working on HomeFIX Project
+-  Interested in building real-world applications
+-  Vavuniya, Sri Lanka
 
 ---
 
@@ -41,7 +41,7 @@ A system for managing students, payments and administration.
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -53,7 +53,7 @@ A system for managing students, payments and administration.
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 - GitHub: https://github.com/Niruksan10
 
@@ -61,6 +61,6 @@ A system for managing students, payments and administration.
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+###  Thanks for visiting my profile!
 
 </div>
